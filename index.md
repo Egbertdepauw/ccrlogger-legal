@@ -1,26 +1,26 @@
-# CCRLog Privacy Policy
+# Anchorline Privacy Policy
 
-_Last updated: 19 May 2026_
+_Last updated: 22 May 2026_
 
-This policy explains what data CCRLog collects, why, where it goes, and what
+This policy explains what data Anchorline collects, why, where it goes, and what
 you can do about it. It is written in plain English on purpose — if anything
 here is unclear, please email us (see the **Contact** section) and we will
 clarify.
 
-CCRLog is a dive-logging app for technical and closed-circuit-rebreather
+Anchorline is a dive-logging app for technical and closed-circuit-rebreather
 divers. It runs on your phone or computer, stores your dives locally, and
 optionally syncs them to the cloud so they are available on your other
 devices.
 
 ## Who is responsible
 
-The data controller for CCRLog is:
+The data controller for Anchorline is:
 
 > **Egbert De Pauw**
 > The Netherlands
 > egbert.de.pauw@gmail.com
 
-CCRLog is currently a privately-run beta. Egbert De Pauw, an individual,
+Anchorline is currently a privately-run beta. Egbert De Pauw, an individual,
 acts as the data controller under the EU General Data Protection
 Regulation (GDPR).
 
@@ -34,7 +34,7 @@ Regulation (GDPR).
 - All data we control is hosted in the European Union.
 - You can ask us at any time to export or delete your data.
 
-## What CCRLog collects, and why
+## What Anchorline collects, and why
 
 ### 1. Account information
 
@@ -119,7 +119,7 @@ account.
 
 ### 6. Map tile requests
 
-When you view a dive site on a map, CCRLog fetches map tiles from
+When you view a dive site on a map, Anchorline fetches map tiles from
 **OpenStreetMap** or **Esri ArcGIS** (depending on the layer you
 select). Those providers see the approximate geographic region you are
 looking at and your IP address. We do not control those providers and
@@ -130,7 +130,7 @@ cannot speak to their retention. Their privacy policies:
 
 ### 7. Subsurface Cloud sync (optional)
 
-If you configure Subsurface Cloud sync in CCRLog, your dive data — in
+If you configure Subsurface Cloud sync in Anchorline, your dive data — in
 the Subsurface git format — is pushed to your own Subsurface Cloud
 account. Subsurface Cloud is operated by the Subsurface project and is
 **not** controlled by us. Their privacy practices apply once data
@@ -139,7 +139,7 @@ stored only in your device's secure keychain.
 
 ## Where data is stored
 
-- **On your device:** in CCRLog's app-private storage. Other apps
+- **On your device:** in Anchorline's app-private storage. Other apps
   cannot read it. This data is not encrypted at rest beyond what the
   operating system provides.
 - **In our cloud backend:** Supabase (Supabase Inc., **EU region**),
@@ -169,7 +169,7 @@ Under GDPR you have the right to:
 - **Erase** your data ("right to be forgotten").
 - **Restrict** or **object** to certain processing.
 - **Portability** — receive your dive data in a structured, commonly-used
-  format. CCRLog supports export to Subsurface XML and UDDF formats from
+  format. Anchorline supports export to Subsurface XML and UDDF formats from
   Settings.
 - **Withdraw consent** at any time where consent was the basis.
 - **Lodge a complaint** with the Dutch Data Protection Authority
@@ -180,7 +180,7 @@ We aim to respond within 30 days.
 
 ## Children
 
-CCRLog is not directed at children under the age of 16. We do not
+Anchorline is not directed at children under the age of 16. We do not
 knowingly collect personal data from under-16s. If you believe a child
 has provided personal data to us, please contact us and we will delete
 it.
@@ -197,7 +197,7 @@ compromised, please email us immediately.
 
 ## Apple and Google as distribution channels
 
-CCRLog is distributed via Apple's TestFlight (and later the App Store
+Anchorline is distributed via Apple's TestFlight (and later the App Store
 and Google Play). These platforms receive metadata about your install
 (device model, OS version, install / crash counts) under their own
 privacy policies, which we do not control:
